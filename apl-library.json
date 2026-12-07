@@ -1,0 +1,20 @@
+{
+  "name": "certbot_dns_duckdns",
+  "package": "certbot_dns_duckdns",
+  "version": "1.0.0",
+  "title": "مكتبة certbot_dns_duckdns — مكتبة certbot_dns_duckdns للغة APL للغة APL",
+  "description": "مكتبة certbot_dns_duckdns للغة APL. كلمات عربية للغة APL تلف حزمة certbot_dns_duckdns.",
+  "entry": "certbot_dns_duckdns_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "certbot_dns_duckdns"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "certbot_dns_duckdns"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-certbot_dns_duckdns"
+}
