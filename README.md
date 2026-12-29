@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة certbot_dns_duckdns للغة APL
 
 مكتبة certbot_dns_duckdns للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `certbot_dns_duckdns`.
